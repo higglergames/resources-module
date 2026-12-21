@@ -1,2 +1,1 @@
-# resources-module
-Resources Module
+# Resources Module
